@@ -1500,6 +1500,12 @@
       "new_count": 15,
       "ongoing_count": 0,
       "expired_count": 191
+    },
+    {
+      "date": "2026-12-31",
+      "new_count": 0,
+      "ongoing_count": 15,
+      "expired_count": 0
     }
   ],
   "title": "🌏 K-Startup 글로벌 · 시설"
